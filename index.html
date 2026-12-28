@@ -30,7 +30,7 @@
 <!-- ===================================================================== -->
 <section id="es" lang="es">
 <h1>Política de privacidad de Descuento Real</h1>
-<p class="updated">Última actualización: 25 de noviembre de 2026 (v1.4)</p>
+<p class="updated">Última actualización: 28 de diciembre de 2026 (v1.6)</p>
 
 <p>Descuento Real (antes llamada ML Price Tracker) es una extensión de Chrome que guarda el historial de precios de los productos que ves en Mercado Libre, Mercado Livre y, si las activas, Falabella, Éxito, Jumbo y Panamericana (Colombia), y te dice si un descuento es real. Esta política explica qué datos maneja, dónde se guardan y cómo puedes borrarlos.</p>
 <p>Descuento Real es un proyecto independiente. No está afiliado, patrocinado ni respaldado por Mercado Libre, Falabella, Éxito, Jumbo ni Panamericana.</p>
@@ -48,7 +48,7 @@
 <p>Esas cuatro tiendas solo se activan si tú lo pides desde el popup o las opciones; en ese momento Chrome te pide permiso para leer sus páginas, y puedes quitarlo cuando quieras. La extensión no lee nada de otras páginas, no accede a tu cuenta en ninguna tienda y no lee tus cookies, compras, mensajes ni datos de pago.</p>
 
 <h2>2. Historial compartido (solo si lo activas)</h2>
-<p>El historial compartido viene <strong>desactivado</strong>. Solo se activa si pulsas «Activar historial compartido» en la pantalla de bienvenida o en la tarjeta de un producto, o si lo enciendes en las opciones. Mientras esté activo:</p>
+<p>El historial compartido viene <strong>desactivado</strong>. Tienes dos opciones, y las dos vienen apagadas: <strong>«Ver y aportar»</strong> y <strong>«Solo ver»</strong>. Se activan solo si pulsas el botón correspondiente en la pantalla de bienvenida o en la tarjeta de un producto, o si las enciendes en las opciones. Mientras «Ver y aportar» (en las opciones, «Historial compartido») esté activo:</p>
 <table>
   <tr><th>Qué se envía</th><th>Para qué</th></tr>
   <tr><td>Código del producto, moneda, precio y precio anterior (si aparece)</td><td>Construir un historial de precios común para todos los usuarios.</td></tr>
@@ -56,11 +56,14 @@
 </table>
 <p>La fecha la pone el servidor. <strong>No se envían</strong> tu nombre, tu correo, el título ni la dirección de la página, tu historial de navegación ni ningún dato de tu cuenta de Mercado Libre.</p>
 <p>Cuando la extensión consulta el historial compartido de un producto, la consulta se hace sin tu identificador anónimo, así que el servidor no puede vincular los productos que miras con tus aportes.</p>
-<p><strong>Alertas de precio:</strong> si tienes alertas y el historial compartido activo, la extensión consulta cada 6 horas el historial compartido de esos productos para avisarte con una notificación de Chrome si bajaron. Esa consulta envía solo el código del producto, sin tu identificador anónimo. Tus precios objetivo, los precios con cupón y los que anotas a mano nunca salen de tu navegador.</p>
+<p><strong>Solo ver:</strong> la extensión consulta el historial de la comunidad de los productos que abres, pero no envía tus precios ni crea un identificador anónimo. Cada consulta envía solo el código del producto.</p>
+<p><strong>Alertas de precio:</strong> si tienes alertas y usas «Ver y aportar» o «Solo ver», la extensión consulta cada 6 horas el historial compartido de esos productos para avisarte con una notificación de Chrome si bajaron. Esa consulta envía solo el código del producto, sin tu identificador anónimo. Tus precios objetivo, los precios con cupón y los que anotas a mano nunca salen de tu navegador.</p>
+<p><strong>Bajadas de precio:</strong> con «Ver y aportar» o «Solo ver», cada 12 horas la extensión consulta el historial de la comunidad de hasta 20 productos que viste en los últimos 45 días. Si otro usuario vio un precio más bajo que el último que viste tú, lo muestra en el icono de la extensión y en el popup. Cada consulta envía solo el código del producto, sin tu identificador anónimo; el resultado se guarda solo en tu navegador. Si activas «Resumen semanal» en las opciones, recibes como máximo una notificación de Chrome por semana con esas bajadas.</p>
 <p>Cualquiera que use la extensión puede consultar el historial compartido, que solo contiene una mediana de precio por producto y por día, sin datos de quién aportó cada precio.</p>
 
 <h2>3. Dónde se guardan los datos compartidos</h2>
 <p>Los datos compartidos se guardan en <a href="https://supabase.com">Supabase</a>, nuestro proveedor de base de datos, en servidores de São Paulo, Brasil. Como en cualquier conexión a internet, Supabase recibe tu dirección IP al procesar cada petición y puede conservarla durante un tiempo limitado en sus registros técnicos, según su <a href="https://supabase.com/privacy">política de privacidad</a>. Nosotros no guardamos tu IP junto a los precios.</p>
+<p><strong>Encuesta al desinstalar:</strong> cuando desinstalas la extensión, Chrome abre una página con una pregunta opcional sobre el motivo. Esa página abre con la versión de la extensión y el idioma en la dirección. Si respondes, se guardan en Supabase el motivo que elegiste, el comentario si escribes uno, la versión y el idioma. No se guarda ningún identificador ni tu IP junto a la respuesta. Si no respondes, no se envía nada.</p>
 
 <h2>4. Lo que no hacemos</h2>
 <ul>
@@ -76,7 +79,7 @@
 <h2>6. Cómo controlar y borrar tus datos</h2>
 <ul>
   <li><strong>Datos locales:</strong> en las opciones, «Eliminar historial» borra todos los precios guardados en tu navegador. «Exportar datos» te da una copia en JSON.</li>
-  <li><strong>Dejar de compartir:</strong> apaga «Historial compartido» en las opciones. No se envía nada más desde ese momento.</li>
+  <li><strong>Dejar de compartir:</strong> apaga «Historial compartido» y «Ver el historial de la comunidad sin aportar» en las opciones. No se envía nada más desde ese momento.</li>
   <li><strong>Aportes compartidos:</strong> en las opciones, «Borrar mis aportes del servidor» elimina todos los precios que enviaste.</li>
   <li><strong>Desinstalar:</strong> borra los datos locales y tu identificador anónimo. Como ese identificador es la única forma de saber qué aportes son tuyos, si quieres borrar tus aportes, hazlo antes de desinstalar.</li>
 </ul>
@@ -95,7 +98,7 @@
 <!-- ===================================================================== -->
 <section id="pt" lang="pt-BR">
 <h1>Política de privacidade do Desconto Real</h1>
-<p class="updated">Última atualização: 25 de novembro de 2026</p>
+<p class="updated">Última atualização: 28 de dezembro de 2026 (v1.6)</p>
 
 <p>O Desconto Real (antes chamado ML Price Tracker) é uma extensão do Chrome que guarda o histórico de preços dos produtos que você vê no Mercado Livre, no Mercado Libre e, se você ativar, na Falabella, Éxito, Jumbo e Panamericana (Colômbia), e mostra se um desconto é real. Esta política explica quais dados ela trata, onde ficam guardados e como você pode apagá-los.</p>
 <p>O Desconto Real é um projeto independente. Não é afiliado, patrocinado nem endossado pelo Mercado Livre, Falabella, Éxito, Jumbo nem Panamericana.</p>
@@ -113,7 +116,7 @@
 <p>Essas quatro lojas só são ativadas se você pedir pelo popup ou pelas opções; nesse momento o Chrome pede permissão para ler as páginas delas, e você pode retirá-la quando quiser. A extensão não lê nada de outras páginas, não acessa sua conta em nenhuma loja e não lê seus cookies, compras, mensagens nem dados de pagamento.</p>
 
 <h2>2. Histórico compartilhado (só se você ativar)</h2>
-<p>O histórico compartilhado vem <strong>desativado</strong>. Ele só é ativado se você clicar em «Ativar histórico compartilhado» na tela de boas-vindas ou no cartão de um produto, ou se ligá-lo nas opções. Enquanto estiver ativo:</p>
+<p>O histórico compartilhado vem <strong>desativado</strong>. Há duas opções, e as duas vêm desligadas: <strong>«Ver e contribuir»</strong> e <strong>«Só ver»</strong>. Elas só são ativadas se você clicar no botão correspondente na tela de boas-vindas ou no cartão de um produto, ou se ligá-las nas opções. Enquanto «Ver e contribuir» (nas opções, «Histórico compartilhado») estiver ativo:</p>
 <table>
   <tr><th>O que é enviado</th><th>Para quê</th></tr>
   <tr><td>Código do produto, moeda, preço e preço anterior (se aparecer)</td><td>Montar um histórico de preços comum a todos os usuários.</td></tr>
@@ -121,11 +124,14 @@
 </table>
 <p>A data é definida pelo servidor. <strong>Não são enviados</strong> seu nome, seu e-mail, o título nem o endereço da página, seu histórico de navegação nem nenhum dado da sua conta do Mercado Livre.</p>
 <p>Quando a extensão consulta o histórico compartilhado de um produto, a consulta é feita sem o seu identificador anônimo, então o servidor não consegue ligar os produtos que você vê às suas contribuições.</p>
-<p><strong>Alertas de preço:</strong> se você tiver alertas e o histórico compartilhado ativo, a extensão consulta a cada 6 horas o histórico compartilhado desses produtos para avisar com uma notificação do Chrome se o preço baixou. Essa consulta envia só o código do produto, sem o seu identificador anônimo. Seus preços alvo, os preços com cupom e os que você anota à mão nunca saem do seu navegador.</p>
+<p><strong>Só ver:</strong> a extensão consulta o histórico da comunidade dos produtos que você abre, mas não envia seus preços nem cria um identificador anônimo. Cada consulta envia só o código do produto.</p>
+<p><strong>Alertas de preço:</strong> se você tiver alertas e usar «Ver e contribuir» ou «Só ver», a extensão consulta a cada 6 horas o histórico compartilhado desses produtos para avisar com uma notificação do Chrome se o preço baixou. Essa consulta envia só o código do produto, sem o seu identificador anônimo. Seus preços alvo, os preços com cupom e os que você anota à mão nunca saem do seu navegador.</p>
+<p><strong>Quedas de preço:</strong> com «Ver e contribuir» ou «Só ver», a cada 12 horas a extensão consulta o histórico da comunidade de até 20 produtos que você viu nos últimos 45 dias. Se outro usuário viu um preço menor que o último que você viu, isso aparece no ícone da extensão e no popup. Cada consulta envia só o código do produto, sem o seu identificador anônimo; o resultado fica só no seu navegador. Se você ativar «Resumo semanal» nas opções, recebe no máximo uma notificação do Chrome por semana com essas quedas.</p>
 <p>Qualquer pessoa que use a extensão pode consultar o histórico compartilhado, que contém apenas uma mediana de preço por produto e por dia, sem dados de quem contribuiu com cada preço.</p>
 
 <h2>3. Onde ficam os dados compartilhados</h2>
 <p>Os dados compartilhados ficam no <a href="https://supabase.com">Supabase</a>, nosso provedor de banco de dados, em servidores em São Paulo, Brasil. Como em qualquer conexão à internet, o Supabase recebe seu endereço IP ao processar cada requisição e pode mantê-lo por um tempo limitado em seus registros técnicos, conforme a <a href="https://supabase.com/privacy">política de privacidade</a> dele. Nós não guardamos seu IP junto com os preços.</p>
+<p><strong>Pesquisa ao desinstalar:</strong> quando você desinstala a extensão, o Chrome abre uma página com uma pergunta opcional sobre o motivo. Essa página abre com a versão da extensão e o idioma no endereço. Se você responder, ficam guardados no Supabase o motivo escolhido, o comentário se você escrever um, a versão e o idioma. Nenhum identificador nem seu IP é guardado junto com a resposta. Se você não responder, nada é enviado.</p>
 
 <h2>4. O que não fazemos</h2>
 <ul>
@@ -141,7 +147,7 @@
 <h2>6. Como controlar e apagar seus dados</h2>
 <ul>
   <li><strong>Dados locais:</strong> nas opções, «Apagar histórico» remove todos os preços salvos no seu navegador. «Exportar dados» gera uma cópia em JSON.</li>
-  <li><strong>Parar de compartilhar:</strong> desligue «Histórico compartilhado» nas opções. A partir desse momento nada mais é enviado.</li>
+  <li><strong>Parar de compartilhar:</strong> desligue «Histórico compartilhado» e «Ver o histórico da comunidade sem contribuir» nas opções. A partir desse momento nada mais é enviado.</li>
   <li><strong>Contribuições compartilhadas:</strong> nas opções, «Apagar minhas contribuições do servidor» remove todos os preços que você enviou.</li>
   <li><strong>Desinstalar:</strong> apaga os dados locais e o seu identificador anônimo. Como esse identificador é a única forma de saber quais contribuições são suas, se quiser apagá-las, faça isso antes de desinstalar.</li>
 </ul>
@@ -160,7 +166,7 @@
 <!-- ===================================================================== -->
 <section id="en" lang="en">
 <h1>Descuento Real privacy policy</h1>
-<p class="updated">Last updated: November 25, 2026</p>
+<p class="updated">Last updated: December 28, 2026 (v1.6)</p>
 
 <p>Descuento Real (formerly ML Price Tracker) is a Chrome extension that keeps the price history of the products you view on Mercado Libre, Mercado Livre and, if you turn them on, Falabella, Éxito, Jumbo and Panamericana (Colombia), and tells you whether a discount is real. This policy explains what data it handles, where it is stored and how you can delete it.</p>
 <p>Descuento Real is an independent project. It is not affiliated with, sponsored or endorsed by Mercado Libre, Falabella, Éxito, Jumbo or Panamericana.</p>
@@ -178,7 +184,7 @@
 <p>Those four stores are turned on only if you ask for it from the popup or the options; Chrome then asks your permission to read their pages, and you can remove it anytime. The extension reads nothing from other pages, does not access your account on any store, and does not read your cookies, purchases, messages or payment details.</p>
 
 <h2>2. Shared history (only if you turn it on)</h2>
-<p>Shared history is <strong>off</strong> by default. It is turned on only if you click "Turn on shared history" on the welcome page or on a product card, or switch it on in the options. While it is on:</p>
+<p>Shared history is <strong>off</strong> by default. There are two options, both off by default: <strong>"View and contribute"</strong> and <strong>"View only"</strong>. They are turned on only if you click the matching button on the welcome page or on a product card, or switch them on in the options. While "View and contribute" (in the options, "Shared history") is on:</p>
 <table>
   <tr><th>What is sent</th><th>Why</th></tr>
   <tr><td>Product code, currency, price and previous price (if shown)</td><td>To build a price history shared by all users.</td></tr>
@@ -186,11 +192,14 @@
 </table>
 <p>The date is set by the server. <strong>Not sent:</strong> your name, your email, the page title or address, your browsing history, or any data from your Mercado Libre account.</p>
 <p>When the extension reads the shared history of a product, the request is made without your anonymous identifier, so the server cannot link the products you view to your contributions.</p>
-<p><strong>Price alerts:</strong> if you have alerts and shared history is on, every 6 hours the extension reads the shared history of those products to send you a Chrome notification if the price dropped. That request sends only the product code, without your anonymous identifier. Your target prices, coupon prices and prices you enter by hand never leave your browser.</p>
+<p><strong>View only:</strong> the extension reads the community history of the products you open, but does not send your prices or create an anonymous identifier. Each request sends only the product code.</p>
+<p><strong>Price alerts:</strong> if you have alerts and use "View and contribute" or "View only", every 6 hours the extension reads the shared history of those products to send you a Chrome notification if the price dropped. That request sends only the product code, without your anonymous identifier. Your target prices, coupon prices and prices you enter by hand never leave your browser.</p>
+<p><strong>Price drops:</strong> with "View and contribute" or "View only", every 12 hours the extension reads the community history of up to 20 products you viewed in the last 45 days. If another user saw a lower price than the last one you saw, it shows on the extension icon and in the popup. Each request sends only the product code, without your anonymous identifier; the result stays in your browser. If you turn on "Weekly summary" in the options, you get at most one Chrome notification a week with those drops.</p>
 <p>Anyone using the extension can read the shared history, which contains only one median price per product per day, with no information about who contributed each price.</p>
 
 <h2>3. Where shared data is stored</h2>
 <p>Shared data is stored with <a href="https://supabase.com">Supabase</a>, our database provider, on servers in São Paulo, Brazil. As with any internet connection, Supabase receives your IP address when it processes each request and may keep it for a limited time in its technical logs, under its <a href="https://supabase.com/privacy">privacy policy</a>. We do not store your IP address with the prices.</p>
+<p><strong>Uninstall survey:</strong> when you uninstall the extension, Chrome opens a page with one optional question about why. That page opens with the extension version and language in its address. If you answer, Supabase stores the reason you chose, your comment if you write one, the version and the language. No identifier and no IP address is stored with the answer. If you don't answer, nothing is sent.</p>
 
 <h2>4. What we don't do</h2>
 <ul>
@@ -206,7 +215,7 @@
 <h2>6. How to control and delete your data</h2>
 <ul>
   <li><strong>Local data:</strong> in the options, "Delete history" removes every price saved in your browser. "Export data" gives you a JSON copy.</li>
-  <li><strong>Stop sharing:</strong> turn off "Shared history" in the options. Nothing else is sent from then on.</li>
+  <li><strong>Stop sharing:</strong> turn off "Shared history" and "See community history without contributing" in the options. Nothing else is sent from then on.</li>
   <li><strong>Shared contributions:</strong> in the options, "Delete my contributions from the server" removes every price you sent.</li>
   <li><strong>Uninstalling</strong> deletes local data and your anonymous identifier. Since that identifier is the only way to know which contributions are yours, delete your contributions before uninstalling if you want them gone.</li>
 </ul>
